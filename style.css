@@ -1,0 +1,582 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:'Trebuchet MS', sans-serif;
+    background-color:#000; 
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+.logo {
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+
+}
+
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+
+.mf img {
+    height: 100px;
+    object-fit: contain;
+}
+
+
+.hero {
+    background: url(2.7finale.png) no-repeat center center/cover;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    
+    
+    
+}
+
+.hero-text {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 20px;
+    border-radius: 10px;
+    -webkit-text-stroke: 0.5px #000;
+}
+
+@keyframes hero {
+    from{
+
+    }
+    to{
+
+    }
+    
+}
+
+.hero h1 {
+    font-size: 100px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+
+.btn {
+    display: inline-block;
+    background: goldenrod;
+    color: black;
+    padding: 15px 20px;
+    text-decoration: none;
+    margin-top: 10px;
+    border-radius: 30px;
+}
+
+
+.content{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   gap: 20px;
+   margin-top: 20px;
+   height: 800px;
+   background: url(rinascita1.jpg) no-repeat center center/cover;
+}
+.box{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction:row;
+    gap:20px;
+    min-height: auto;
+    margin-bottom: 80px;
+    margin-left: 5%;
+    margin-right: auto;
+    opacity: 0.7;
+
+}
+.Biography{
+    text-align: center;
+    margin-bottom: 50px;
+    color: white;
+    
+}
+
+.box1{
+    background-color:bisque;
+    border: 3px solid goldenrod;
+    padding: 20px;
+    width: 30%;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0.2);
+    padding-top: 100px;
+
+
+}
+.box1 h2{
+    padding-bottom: 50px;
+}
+.box2{
+    background-color:bisque;
+    border: 3px solid goldenrod;
+    padding: 20px;
+    width: 30%;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0.2);
+    padding-top: 100px;
+
+
+}
+.box2 h2{
+    padding-bottom: 50px;
+}
+.box3{
+    background-color:bisque;
+    border: 3px solid goldenrod;
+    padding: 20px;
+    width: 30%;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0.2);
+    padding-top: 100px;
+
+
+}
+.box3 h2{
+    padding-bottom: 50px;
+}
+
+h2{
+    text-align: center;
+}
+
+span{
+    color: rgb(235, 184, 44);
+}
+p{
+    text-align: center;
+    color: black;
+}
+
+
+.works{
+    height: 800px;
+    position: relative;
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   margin-bottom: 30px;
+
+   
+}
+.works-text{
+    text-align: center;
+    color: white;
+    padding: 50px;
+
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap:wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.albums {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.phrolova{
+    text-align: center;
+    padding: 15px;
+    border: 2px solid #333;
+    height: 500px;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    background: url(wuwa_images/phrolova1.jpg) no-repeat center center/cover;
+}
+
+.augusta{
+    text-align: center;
+    padding: 15px;
+    border: 2px solid #333;
+    height: 500px;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    background: url(wuwa_images/augusta1.jpg) no-repeat center center/cover;
+}
+
+.iuno {
+    text-align: center;
+    padding: 15px;
+    border: 2px solid #333;
+    height: 500px;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    background: url(wuwa_images/iuno1.jpg) no-repeat center center/cover;
+   
+}
+.qiuyuan{
+    text-align: center;
+    background-color: white;
+    padding: 15px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    background: url(wuwa_images/qiuyuan3.jpg) no-repeat center center/cover;
+}
+.galbrena{
+    text-align: center;
+    background-color: white;
+    padding: 15px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    background: url(wuwa_images/galbrena.jpg) no-repeat center center/cover;
+}
+
+.gallery1 {
+    display: flex;
+    justify-content: center;
+    flex-wrap:wrap;
+    gap: 10px;
+   
+}
+
+.albums1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.phoebe{
+    text-align: center;
+    padding: 15px;
+    border: 2px solid #333;
+    height: 500px;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    background: url(wuwa_images/phoebe2.webp) no-repeat center center/cover;
+}
+
+.brant{
+    text-align: center;
+    padding: 15px;
+    border: 2px solid #333;
+    height: 500px;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    background: url(wuwa_images/brant1.jpg) no-repeat center center/cover;
+}
+
+.roccia {
+    text-align: center;
+    padding: 15px;
+    border: 2px solid #333;
+    height: 500px;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    background: url(wuwa_images/roccia1.webp) no-repeat center center/cover;
+   
+}
+.zani{
+    text-align: center;
+    background-color: white;
+    padding: 15px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    background: url(wuwa_images/zani1.jpg) no-repeat center center/cover;
+}
+.carlotta{
+    text-align: center;
+    background-color: white;
+    padding: 15px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    background: url(wuwa_images/carlotta1.jpg) no-repeat center center/cover;
+}
+
+.gallery2 {
+    display: flex;
+    justify-content: center;
+    flex-wrap:wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.albums2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.ciaccona{
+    text-align: center;
+    padding: 15px;
+    border: 2px solid #333;
+    height: 500px;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    background: url(wuwa_images/ciaccona.jpg) no-repeat center center/cover;
+}
+
+.cartetheya{
+    text-align: center;
+    padding: 15px;
+    border: 2px solid #333;
+    height: 500px;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    background: url(wuwa_images/cartetheya.jpg) no-repeat center center/cover;
+}
+
+.lupa {
+    text-align: center;
+    padding: 15px;
+    border: 2px solid #333;
+    height: 500px;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+    background: url(wuwa_images/lupa.jpg) no-repeat center center/cover;
+   
+}
+
+
+.about {
+    background-color:#000;
+    padding: 50px 20px;
+    text-align: center;
+    height: 10%;
+    
+    
+}
+
+.about-container {
+    background: url(rovers.jpg) no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-text {
+    flex: 1;
+    padding:20px;
+    background-color: rgb(0, 0, 0, 0.7);
+   
+}
+.about-text button {
+    background: black;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    margin-top: 10px;
+    border-radius: 30px;
+}
+
+.about-text h2 {
+    font-size: 40px;
+    color: white;
+}
+
+.about-text p {
+    font-size:19px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.about-image {
+    flex: 1;
+    text-align: center;
+    margin-right: 200px;
+    margin-top: 100px;
+   
+}
+
+.about-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    
+}
+
+
+
+
+.contact {
+    background-color:bisque;
+    padding: 60px 20px;
+    text-align: center;
+    height:800px;
+}
+
+.contact-content {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    background-color:black;
+    background-position: center;
+    border: 3px solid goldenrod; 
+    border-radius: 10px;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+    margin-top: 20px;
+}
+
+.contact h2 {
+    color:white;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.contact p {
+    font-size: 16px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid goldenrod;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color:goldenrod;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: goldenrod;
+    opacity: 0.9;
+}
+
+.contact-info {
+    margin-top: 20px;
+}
+
+.contact-info p {
+    font-size: 16px;
+    color: white;
+}
+
+
+
+footer p{
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 5px;
+
+}
+
+@media (max-width: 768px) {
+
+    /* STACK EVERYTHING */
+    .box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* CARDS FULL WIDTH GRID */
+    .albums, .albums1, .albums2 {
+        justify-content: center;
+    }
+
+    .albums div,
+    .albums1 div,
+    .albums2 div {
+        width: 45%;
+    }
+
+    /* HERO TEXT FIX */
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    /* REMOVE BIG IMAGE */
+    .mf {
+        display: none;
+    }
+
+    /* ABOUT FIX */
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-image {
+        margin: 0;
+    }
+
+    /* CONTACT HEIGHT FIX */
+    .contact {
+        height: auto;
+    }
+}
